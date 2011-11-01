@@ -1,1 +1,5 @@
-Welcome to the passport-linkedin wiki!
+Welcome to the Passport-LinkedIn wiki!
+
+## Maintainers
+
+[[How To Deliver a Release]]
